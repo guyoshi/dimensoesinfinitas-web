@@ -30,13 +30,20 @@ export default {
    if (typeof body.elapsed!=='number'||body.elapsed<2500||body.elapsed>86400000) return json({message:'Atualize a página e tente novamente.'},400);
    // Guardar apenas a origem geral, sem informações pessoais nem query strings.
    const source = body.source==='/ciclo-de-jesed/ruinas-dos-ceus/'?'pagina_do_livro':'pagina_inicial';
+   const allowed = ['utm_source','utm_medium','utm_campaign','utm_content'];
+   const incoming = body.attribution && typeof body.attribution==='object' ? body.attribution : {};
+   const attribution = {};
+   for (const key of allowed) {
+     const value = incoming[key];
+     if (typeof value === 'string' && /^[a-z0-9._-]{1,70}$/i.test(value)) attribution[key]=value;
+   }
    const payload={
     email, reactivate_existing:false, send_welcome_email:true,
     double_opt_override:'on',
-    utm_source:'dimensoesinfinitas.com',
-    utm_medium:'site_proprio',
-    utm_campaign:'ruinas_dos_ceus_pre_lancamento',
-    utm_content:source,
+    utm_source:attribution.utm_source||'dimensoesinfinitas.com',
+    utm_medium:attribution.utm_medium||'site_proprio',
+    utm_campaign:attribution.utm_campaign||'ruinas_dos_ceus_pre_lancamento',
+    utm_content:attribution.utm_content||source,
     referring_site:'https://dimensoesinfinitas.com/'
    };
    let result;
