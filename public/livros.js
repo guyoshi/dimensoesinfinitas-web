@@ -21,7 +21,7 @@
   document.querySelectorAll('[data-diario-kindle-note]').forEach(n => {
     n.textContent = diario.kindleUrl
       ? 'Abre a página oficial da edição Kindle.'
-      : 'Abre uma busca na Amazon. O link direto da edição atual ainda está em confirmação; confira o título antes de comprar.';
+      : 'Abre uma busca na Amazon. Confira se o resultado é Os Elos das Sombras antes de comprar.';
   });
   document.querySelectorAll('[data-diario-impresso]').forEach(slot => {
     const direct = /^https:\/\//.test(diario.impressoUrl);
