@@ -1,5 +1,7 @@
 # Textos oficiais: e-mails da beehiiv Free | Dimensões Infinitas
 
+> **Atualização 27/11/2026:** esta página é o **rascunho histórico** de outubro. A sequência editorial atual, com nove mensagens (boas-vindas + oito newsletters), versões visuais HTML e controles de pré-venda está em [Funil editorial](email-marketing/PLANO_FUNIL_RUINAS.md) e [E-mails prontos](email-marketing/EMAILS_PRONTOS.md). **Nenhuma campanha foi criada, programada ou enviada na beehiiv apenas por existir no GitHub.** A confirmação DOI depende do botão nativo da plataforma. 
+
 Atualizado em 23/10/2026. **Textos prontos para colar nos Preset Emails da beehiiv. Não significam mensagens enviadas.** O plano Free tem confirmação DOI e um welcome email, não automações longas gratuitas.
 
 ## Identificação visual/remetente
