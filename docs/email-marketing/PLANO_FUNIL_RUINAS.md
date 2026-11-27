@@ -30,7 +30,9 @@ Objetivo: **descoberta social → primeiro capítulo sem cadastro obrigatório �
 | 18/02 | `08-2027-02-18-reta-final` | O céu está prestes a cair | Condicional |
 | 23/02 | `09-2027-02-23-lancamento` | Ruínas dos Céus já está disponível 📖 | Bloqueado |
 
-### Portões obrigatórios de aprovação
+### Portões obrigatórios de aprovação**Portão obrigatório para cada peça:** antes de criar, agendar ou enviar, aplicar [Checklist de qualidade pré-publicação](CHECKLIST_PRE_PUBLICACAO.md), rever literatura, conversão, visual, links e confirmação do autor. A revisão do assistente não substitui a decisão do Gui nem o teste real na plataforma.
+
+
 
 1. **Conferir no painel:** estado real de assinantes, volume de ativos, remetente, reply-to, DOI, welcome, endereço/contacto e descadastro nativo. O endpoint público `/api/newsletter/status` ter `ready:true` confirma apenas configuração de variáveis, não o recebimento de e-mails.
 2. **Teste ponta a ponta com dois endereços controlados pelo autor:** enviar formulário com consentimento, receber DOI, clicar, receber welcome, verificar cadastro ativo, testar email de campanha por função de teste, depois descadastro e reenvio bloqueado para cancelados. Não inventar resultados; não cadastrar terceiros.
