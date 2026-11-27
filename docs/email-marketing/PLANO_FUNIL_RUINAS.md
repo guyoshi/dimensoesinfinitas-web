@@ -13,7 +13,7 @@ Objetivo: **descoberta social → primeiro capítulo sem cadastro obrigatório �
 ### Envio previsto
 
 - DOI: somente ao solicitar cadastro, com botão nativo de confirmação da beehiiv; não inserir link manual.
-- Welcome: uma vez após confirmação. Implementar como **Preset Welcome Email** e verificar que não dispara em loop.
+- Welcome: uma vez após confirmação. Implementar como **Preset Welcome Email**, verificar que não dispara em loop. **O texto de boas-vindas é propositalmente atemporal**, para continuar válido após o lançamento; ao mudar de fase, rever o assunto e a promessa da newsletter no site.
 - Campanhas: **02 a 09**, enviar apenas a inscritos *ativos/confirmados* e com possibilidade de descadastro. Começar com 1 e-mail a cada 2–3 semanas, aproximar as mensagens ao lançamento. Horário inicial sugerido: **10h de Brasília / 13h de Lisboa**; após 2–3 envios, avaliar cliques e respostas reais e ajustar, sem supor horário universal.
 - Reavaliar a lista antes de cada envio. Não enviar se não houver assinantes ativos, se a confirmação double opt-in falhar ou se a mensagem não tiver sido conferida em dispositivos.
 - Personalizações com nome somente se a beehiiv tiver dado de nome confiável: o formulário atual coleta **apenas e-mail**, portanto usar “Olá!” em todos os envios, sem `{{first_name}}` inventado.
