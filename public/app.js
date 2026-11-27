@@ -27,6 +27,26 @@
     updateCountdown();
     setInterval(updateCountdown, 1000);
   }
+  // Preserva parâmetros UTM entre as páginas do livro sem cookies ou rastreadores.
+  // Os parâmetros só são enviados ao provedor após consentimento explícito.
+  const allowedUtm = ['utm_source','utm_medium','utm_campaign','utm_content'];
+  const query = new URLSearchParams(location.search);
+  const campaign = Object.fromEntries(allowedUtm.map(key => [key, query.get(key) || ''])
+    .filter(([, value]) => /^[a-z0-9._-]{1,70}$/i.test(value)));
+  if (Object.keys(campaign).length) {
+    $all('a[href]').forEach(link => {
+      const raw = link.getAttribute('href');
+      if (!raw || raw.startsWith('#')) return;
+      let target;
+      try { target = new URL(raw, location.href); } catch { return; }
+      if (target.origin !== location.origin ||
+          !(target.pathname === '/' || target.pathname.startsWith('/ciclo-de-jesed/ruinas-dos-ceus/'))) return;
+      Object.entries(campaign).forEach(([key, value]) => {
+        if (!target.searchParams.has(key)) target.searchParams.set(key, value);
+      });
+      link.href = target.pathname + target.search + target.hash;
+    });
+  }
   const forms = $all('.newsletter-form');
   if (!forms.length) return;
   let available = false;
@@ -76,7 +96,8 @@
             consent:consent.checked,
             trap:form.querySelector('[name=website]')?.value||'',
             elapsed:Math.max(0,Date.now()-Number(form.dataset.started || Date.now())),
-            source:window.location.pathname
+            source:window.location.pathname,
+            attribution:campaign
           })
         });
         const result=await resp.json().catch(()=>({}));
