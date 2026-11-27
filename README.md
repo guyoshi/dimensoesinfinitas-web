@@ -50,6 +50,14 @@ Foto de autor: `public/assets/guilherme-s-l-anjos-autor.webp`, derivada da **met
 
 Capa existente em `public/assets/ruinas-dos-ceus-capa.webp`. Logos, selo N e assinatura originais copiados do repositório canônico `98 - Assets Gerais/Logos/Dimensões Infinitas/` para `public/assets/`, sem refazer tipografia. Nome de autoria oficial: **Guilherme S. L. Anjos**.
 
+## Marketing por e-mail (27/11/2026)
+
+- [Plano do funil e calendário de disparos](docs/email-marketing/PLANO_FUNIL_RUINAS.md), com DOI, Welcome Email e oito newsletters manuais até 23/02/2027.
+- [Nove cópias prontas para revisão editorial](docs/email-marketing/EMAILS_PRONTOS.md).
+- [Checklist obrigatório de revisão antes de publicar](docs/email-marketing/CHECKLIST_PRE_PUBLICACAO.md).
+- [Pré-visualizações HTML por mensagem](docs/email-marketing/html/) com identidade azul/dourado; precisam ser recriadas/validadas no editor beehiiv para adicionar descadastro e rodapé nativos.
+- **Status:** textos no GitHub, não importados para a beehiiv e não enviados. Testes ponta a ponta de opt-in, entrega e descadastro ainda pendentes; nunca inferir que `ready:true` confirma entregabilidade.
+
 ## Técnica
 Cloudflare Workers com static assets em `./public`, Worker `src/index.js` exclusivo para `/api/*`. `wrangler.jsonc` configura binding `ASSETS` e `run_worker_first: ["/api/*"]`. A newsletter usa a API beehiiv v2 para criar inscritos com double opt-in obrigatório e boas-vindas (plano Free), se configurada; o Worker nunca publica tokens ao browser. Frontend informa indisponibilidade enquanto não estiver configurado.
 
