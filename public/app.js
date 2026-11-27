@@ -1,6 +1,32 @@
 (() => {
   'use strict';
   const $all = (q, root=document) => [...root.querySelectorAll(q)];
+  const countdowns = $all('[data-launch-countdown]');
+  if (countdowns.length) {
+    const updateCountdown = () => {
+      countdowns.forEach(el => {
+        const deadline = Date.parse(el.dataset.launchDate || '');
+        if (!Number.isFinite(deadline)) return;
+        const remaining = Math.max(0, deadline - Date.now());
+        const units = {
+          days: Math.floor(remaining / 86400000),
+          hours: Math.floor((remaining / 3600000) % 24),
+          minutes: Math.floor((remaining / 60000) % 60),
+          seconds: Math.floor((remaining / 1000) % 60)
+        };
+        Object.entries(units).forEach(([unit, value]) => {
+          const node = el.querySelector('[data-unit="' + unit + '"]');
+          if (node) node.textContent = String(value).padStart(2, '0');
+        });
+        if (remaining === 0) {
+          const status = el.parentElement?.querySelector('[data-countdown-status]');
+          if (status) status.textContent = 'Chegou a data anunciada de lançamento!';
+        }
+      });
+    };
+    updateCountdown();
+    setInterval(updateCountdown, 1000);
+  }
   const forms = $all('.newsletter-form');
   if (!forms.length) return;
   let available = false;
