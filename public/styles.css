@@ -554,3 +554,212 @@ body.marketing-page .footer-bottom span{overflow-wrap:break-word}
 .launch-countdown small{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
 .launch-footnote{font-size:12px;color:var(--muted);line-height:1.55;margin-top:10px!important}
 @media (max-width:420px){.launch-announcement{padding:16px 12px}.launch-countdown{gap:5px}.launch-countdown small{font-size:9px}}
+
+/* Etérea: acabamento visual do lançamento 23/02/2027 */
+/* Mantém o layout editorial existente e usa apenas a arte canônica de Etérea. */
+body.cinematic-home .hero .aether-orbit,
+body.book-hybrid .book-hero .aether-orbit{
+  position:absolute;inset:0;z-index:0;pointer-events:none;opacity:.65;
+  background:
+    radial-gradient(circle at 13% 17%,rgba(255,233,175,.75) 0 1px,transparent 2.2px),
+    radial-gradient(circle at 34% 72%,rgba(255,233,175,.45) 0 1px,transparent 2.3px),
+    radial-gradient(circle at 76% 18%,rgba(255,233,175,.7) 0 1px,transparent 2.5px),
+    radial-gradient(circle at 95% 73%,rgba(255,233,175,.52) 0 1px,transparent 2.4px),
+    radial-gradient(ellipse 42% 65% at 75% 42%,rgba(223,170,102,.14),transparent 80%);
+}
+body.cinematic-home .hero .hero-grid,
+body.book-hybrid .book-hero .hero-grid{position:relative;z-index:1}
+body.cinematic-home .hero .aether-overline,
+body.book-hybrid .book-hero .aether-overline{
+  display:flex;align-items:center;flex-wrap:wrap;gap:9px;
+  max-width:640px;margin:0 0 20px!important;
+  font:750 11px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;
+  letter-spacing:.18em;color:#ecd1a3!important;text-transform:uppercase;
+}
+.aether-overline>span:first-child{font-size:15px;line-height:1;color:#ffe4ad}
+.aether-overline-rule{display:inline-block;width:29px;height:1px;background:linear-gradient(90deg,#f6daa5,transparent)}
+body.cinematic-home .hero .cover-stage,
+body.book-hybrid .book-hero .cover-stage{
+  position:relative;border-radius:13px;
+  box-shadow:0 27px 80px rgba(0,0,0,.40),0 0 70px rgba(217,172,105,.10);
+  animation:aetherFloat 9s ease-in-out infinite;
+}
+body.cinematic-home .hero .cover-stage:after,
+body.book-hybrid .book-hero .cover-stage:after{
+  content:"";position:absolute;inset:7px;pointer-events:none;border-radius:8px;
+  border:1px solid rgba(241,209,155,.22);
+}
+@keyframes aetherFloat{
+  0%,100%{transform:translateY(0)}
+  50%{transform:translateY(-7px)}
+}
+
+/* A contagem regressiva passa a parecer um pequeno painel de um observatório. */
+body.cinematic-home .launch-announcement,
+body.book-hybrid .launch-announcement{
+  position:relative;overflow:hidden;
+  padding:22px 24px 20px;border:1px solid rgba(246,209,143,.51);border-radius:16px;
+  background:
+    radial-gradient(ellipse 80% 130% at 100% 0%,rgba(229,178,99,.17),transparent 65%),
+    linear-gradient(135deg,rgba(8,21,36,.88),rgba(22,46,66,.77));
+  box-shadow:0 18px 48px rgba(0,0,0,.22),inset 0 1px rgba(255,231,186,.14);
+}
+body.cinematic-home .launch-announcement:before,
+body.book-hybrid .launch-announcement:before{
+  content:"";position:absolute;top:0;left:20px;right:20px;height:2px;
+  background:linear-gradient(90deg,transparent,#f5d6a0 33%,#f5d6a0 67%,transparent);
+  opacity:.75;pointer-events:none;
+}
+body.cinematic-home .launch-label,
+body.book-hybrid .launch-label{
+  color:#f4d9ac!important;font-size:11px;font-weight:800;
+  letter-spacing:.14em;text-transform:uppercase;
+}
+body.cinematic-home .launch-countdown-title,
+body.book-hybrid .launch-countdown-title{color:#f3efe7!important;font-size:14px;line-height:1.55}
+body.cinematic-home .launch-countdown,
+body.book-hybrid .launch-countdown{gap:9px;margin:15px 0 10px}
+body.cinematic-home .launch-countdown span,
+body.book-hybrid .launch-countdown span{
+  min-height:82px;padding:10px 6px;
+  background:linear-gradient(150deg,rgba(6,19,32,.78),rgba(29,52,70,.6));
+  border:1px solid rgba(247,214,158,.27);
+  border-radius:10px;box-shadow:inset 0 1px rgba(255,255,255,.055);
+}
+body.cinematic-home .launch-countdown strong,
+body.book-hybrid .launch-countdown strong{
+  color:#ffe0a6;font:600 clamp(25px,3vw,37px)/1.1 Georgia,serif;
+  font-variant-numeric:tabular-nums;letter-spacing:-.03em;
+}
+body.cinematic-home .launch-countdown small,
+body.book-hybrid .launch-countdown small{
+  color:#cfd9dd;font-size:10px;letter-spacing:.09em;margin-top:8px;
+}
+body.cinematic-home .launch-footnote,
+body.book-hybrid .launch-footnote{
+  max-width:520px;color:#d4dfeb!important;font-size:12px;line-height:1.65;
+}
+
+/* As três forças do livro: faixa editorial, sem spoilers. */
+body.book-hybrid .aether-tenets{
+  position:relative;padding:26px 0;
+  background:linear-gradient(110deg,#0d2235,#182f43 53%,#10273a);
+  border-top:1px solid rgba(238,197,124,.45);
+  border-bottom:1px solid rgba(238,197,124,.45);
+}
+body.book-hybrid .aether-tenets:before{
+  content:"";position:absolute;top:0;left:0;right:0;height:1px;
+  background:linear-gradient(90deg,transparent,#f0d09a,transparent);opacity:.55;
+}
+body.book-hybrid .aether-tenets-grid{
+  display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0;align-items:center;
+}
+body.book-hybrid .aether-tenet{
+  display:flex;align-items:center;gap:17px;min-width:0;padding:4px 24px;
+}
+body.book-hybrid .aether-tenet:first-child{padding-left:0}
+body.book-hybrid .aether-tenet+.aether-tenet{border-left:1px solid rgba(249,218,156,.22)}
+body.book-hybrid .aether-tenet-number{
+  flex:0 0 auto;color:rgba(238,194,127,.56);font:italic 35px/1 Georgia,serif;
+}
+body.book-hybrid .aether-tenet h2{
+  margin:0 0 2px;color:#f5dcad;font:400 clamp(22px,2.4vw,27px)/1.2 Georgia,serif;
+  letter-spacing:-.015em;
+}
+body.book-hybrid .aether-tenet p{
+  margin:0;color:#dbe4e9;font-size:12px;line-height:1.5;
+}
+
+/* Ritmo visual: pequenos traços dourados e imagens enquadradas em papel antigo. */
+body.cinematic-home .highlight .section-head h2:after,
+body.cinematic-home .cycle-section h2:after,
+body.book-hybrid .book-story .book-prose h2:after,
+body.book-hybrid .book-experience .book-heading h2:after,
+body.book-hybrid .book-cycle .book-prose h2:after{
+  content:"";display:block;width:75px;height:2px;margin:19px 0 0;
+  background:linear-gradient(90deg,#b4854c,rgba(180,133,76,0));
+}
+body.cinematic-home .discovery-cards article,
+body.book-hybrid .book-traits article{
+  position:relative;overflow:hidden;
+  border-radius:14px;border:1px solid rgba(173,138,91,.32);
+  box-shadow:0 10px 28px rgba(31,46,57,.07);
+  transition:transform .28s ease,box-shadow .28s ease;
+}
+body.cinematic-home .discovery-cards article:before,
+body.book-hybrid .book-traits article:before{
+  content:"✦";position:absolute;top:12px;right:17px;
+  color:#b18a57;font-size:17px;opacity:.82;
+}
+body.cinematic-home .discovery-cards article:after,
+body.book-hybrid .book-traits article:after{
+  content:"";position:absolute;top:0;left:0;right:0;height:3px;
+  background:linear-gradient(90deg,#c59d62,transparent 78%);
+}
+@media (hover:hover) and (pointer:fine){
+ body.cinematic-home .discovery-cards article:hover,
+ body.book-hybrid .book-traits article:hover{
+   transform:translateY(-4px);box-shadow:0 18px 38px rgba(31,46,57,.12);
+ }
+}
+body.cinematic-home .eterea-figure,
+body.cinematic-home .eterea-wide,
+body.book-hybrid .book-image{
+  border-radius:13px;overflow:hidden;border:1px solid rgba(137,101,64,.28);
+  box-shadow:0 18px 43px rgba(29,44,55,.16);
+}
+body.book-hybrid .sample-paper:before{
+  content:"✦　✧　✦";display:block;color:#a87943;
+  font:17px/1 Georgia,serif;letter-spacing:.2em;margin-bottom:12px;
+}
+
+/* Convite de lançamento com luz difusa: mantém o formulário e o contraste. */
+body.cinematic-home .email-section,
+body.book-hybrid .book-newsletter{position:relative;isolation:isolate;overflow:hidden}
+body.cinematic-home .email-section:before,
+body.book-hybrid .book-newsletter:before{
+  content:"";position:absolute;inset:0;z-index:-1;pointer-events:none;
+  background:radial-gradient(ellipse 46% 100% at 94% 10%,rgba(232,188,119,.14),transparent 85%),
+             radial-gradient(ellipse 35% 65% at 6% 96%,rgba(169,196,219,.1),transparent 80%);
+}
+body.cinematic-home .email-section .container,
+body.book-hybrid .book-newsletter .container{position:relative;z-index:1}
+
+/* Refinamentos mobile e acessibilidade, sem alterar a navegação existente. */
+@media(max-width:850px){
+  body.book-hybrid .aether-tenets{padding:22px 0}
+  body.book-hybrid .aether-tenet{padding:0 13px;gap:11px}
+  body.book-hybrid .aether-tenet-number{font-size:29px}
+  body.book-hybrid .aether-tenet p{font-size:11px}
+}
+@media(max-width:680px){
+  body.cinematic-home .hero .aether-orbit,
+  body.book-hybrid .book-hero .aether-orbit{opacity:.42}
+  body.cinematic-home .hero .aether-overline,
+  body.book-hybrid .book-hero .aether-overline{
+    gap:7px;margin-bottom:16px!important;font-size:10px;letter-spacing:.12em;
+  }
+  .aether-overline-rule{width:16px}
+  body.cinematic-home .launch-announcement,
+  body.book-hybrid .launch-announcement{padding:18px 14px 16px}
+  body.cinematic-home .launch-countdown,
+  body.book-hybrid .launch-countdown{gap:6px}
+  body.cinematic-home .launch-countdown span,
+  body.book-hybrid .launch-countdown span{min-height:69px;padding:8px 3px}
+  body.cinematic-home .launch-countdown strong,
+  body.book-hybrid .launch-countdown strong{font-size:clamp(23px,6.1vw,30px)}
+  body.cinematic-home .launch-countdown small,
+  body.book-hybrid .launch-countdown small{font-size:9px;letter-spacing:0}
+  body.book-hybrid .aether-tenets-grid{grid-template-columns:1fr;gap:12px}
+  body.book-hybrid .aether-tenet,
+  body.book-hybrid .aether-tenet:first-child{padding:0 0 11px;gap:15px}
+  body.book-hybrid .aether-tenet+.aether-tenet{
+    border-left:0;border-top:1px solid rgba(249,218,156,.16);padding-top:12px;
+  }
+  body.book-hybrid .aether-tenet:last-child{padding-bottom:0}
+  body.book-hybrid .aether-tenet-number{width:34px;text-align:center}
+}
+@media(prefers-reduced-motion:reduce){
+  body.cinematic-home .hero .cover-stage,
+  body.book-hybrid .book-hero .cover-stage{animation:none}
+}
