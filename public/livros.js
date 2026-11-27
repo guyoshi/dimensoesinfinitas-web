@@ -1,13 +1,12 @@
 /* Catálogo de obras do autor.
- * Quando houver URLs verificadas do KDP:
- * 1. Substitua kindleUrl pelo link completo /dp/ASIN da edição 'Os Elos das Sombras'.
- * 2. Quando a impressão revisada estiver pronta e a página correta estiver ativa, substitua impressoUrl.
- * 3. Mantenha URLs vazias até confirmar, para evitar ligar a uma edição antiga.
+ * Kindle verificado: ASIN B09NKJ5P87, ficha atual de 'Os Elos das Sombras'.
+ * Quando a nova publicação física estiver pronta, defina impressoUrl com a ficha correta.
+ * Mantenha impressoUrl vazio até confirmar, para evitar ligar à edição anterior.
  * Não alterar os CTAs e a newsletter de Ruínas dos Céus. */
 (() => {
   'use strict';
   const diario = {
-    kindleUrl: '',
+    kindleUrl: 'https://www.amazon.com.br/dp/B09NKJ5P87',
     impressoUrl: '',
     buscaKindleUrl: 'https://www.amazon.com.br/s?k=Di%C3%A1rio+Sobrenatural+Os+Elos+das+Sombras+Guilherme+Anjos&i=digital-text'
   };
