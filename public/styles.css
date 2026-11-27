@@ -763,3 +763,15 @@ body.book-hybrid .book-newsletter .container{position:relative;z-index:1}
   body.cinematic-home .hero .cover-stage,
   body.book-hybrid .book-hero .cover-stage{animation:none}
 }
+
+/* Leitura gratuita: próximo capítulo opcional e chamada de lançamento acessível. */
+body.reader-unified .reader-back-chapter{margin:0 0 23px;font:600 13px/1.5 system-ui,sans-serif}
+body.reader-unified .reader-back-chapter a{color:inherit;text-decoration:underline;text-underline-offset:4px}
+body.reader-unified .reader-end-eyebrow{font:800 11px/1.5 system-ui,sans-serif;letter-spacing:.13em;text-transform:uppercase;opacity:.76;margin-bottom:12px}
+body.reader-unified .reader-end-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin:24px auto}
+body.reader-unified .reader-end-actions .btn{min-height:48px;line-height:1.35;white-space:normal;text-align:center}
+body.reader-unified .read-end-small{font:12px/1.65 system-ui,sans-serif;opacity:.8;margin:19px auto 0}
+@media(max-width:600px){
+ body.reader-unified .reader-end-actions{flex-direction:column;align-items:stretch}
+ body.reader-unified .reader-end-actions .btn{width:100%}
+}
