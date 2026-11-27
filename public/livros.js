@@ -15,7 +15,7 @@
     const direct = /^https:\/\/www\.amazon\.com\.br\//.test(diario.kindleUrl);
     a.href = direct ? diario.kindleUrl : diario.buscaKindleUrl;
     a.textContent = direct ? 'Comprar eBook Kindle na Amazon ↗' : 'Procurar eBook Kindle na Amazon ↗';
-    a.rel = 'noopener noreferrer sponsored';
+    a.rel = 'noopener noreferrer';
     a.target = '_blank';
   });
   document.querySelectorAll('[data-diario-kindle-note]').forEach(n => {
@@ -30,7 +30,7 @@
     a.className = 'btn diary-button-print';
     a.href = diario.impressoUrl;
     a.target = '_blank';
-    a.rel = 'noopener noreferrer sponsored';
+    a.rel = 'noopener noreferrer';
     a.textContent = 'Comprar edição impressa ↗';
     slot.replaceChildren(a);
     const note = document.querySelector('[data-diario-impresso-note]');
