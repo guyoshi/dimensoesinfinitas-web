@@ -28,7 +28,7 @@ Mas Jokara começa a notar sinais que os demais preferem ignorar. Se você gosta
 
 Os dois primeiros capítulos estão disponíveis gratuitamente, sem cadastro obrigatório. Comece pelo primeiro e avance apenas se tiver vontade.
 
-Até o lançamento, vou compartilhar notícias pontuais sobre Etérea e a preparação do livro, sempre sem revelar os seus mistérios.
+Vou compartilhar notícias pontuais sobre Etérea, os livros e a criação desse universo, sempre sem revelar os seus mistérios.
 
 **[LER O PRIMEIRO CAPÍTULO](https://dimensoesinfinitas.com/ciclo-de-jesed/ruinas-dos-ceus/ler/?utm_source=beehiiv&utm_medium=email&utm_campaign=ruinas_2027&utm_content=welcome_cap1)**
 
