@@ -775,3 +775,145 @@ body.reader-unified .read-end-small{font:12px/1.65 system-ui,sans-serif;opacity:
  body.reader-unified .reader-end-actions{flex-direction:column;align-items:stretch}
  body.reader-unified .reader-end-actions .btn{width:100%}
 }
+
+/* Catálogo de obras e Diário Sobrenatural · 27/11/2026 */
+/* Home: peça secundária posicionada após captura de leads e biografia. */
+body.cinematic-home .other-books-section{background:#edf0ed;border-top:1px solid #dfe1dc;padding:76px 0}
+body.cinematic-home .other-books-section .section-head{max-width:780px;margin-bottom:32px}
+body.cinematic-home .other-books-section .section-head h2{color:#1b3245;font-size:clamp(31px,3.8vw,48px)}
+body.cinematic-home .other-books-section .section-head p:not(.eyebrow){color:#53616c}
+body.cinematic-home .other-books-section .eyebrow{color:#84613b}
+body.cinematic-home .other-book-card{
+ display:grid;grid-template-columns:minmax(180px,300px) minmax(0,1fr);
+ gap:clamp(23px,5vw,62px);padding:clamp(19px,4vw,36px);
+ align-items:center;background:linear-gradient(125deg,#fbfaf6,#eff3f2);
+ border-radius:20px;border:1px solid #d2d7d4;box-shadow:0 16px 48px rgba(21,43,59,.11);
+ max-width:1100px;margin:auto;
+}
+body.cinematic-home .other-book-glyph{
+ position:relative;display:flex;flex-direction:column;justify-content:space-between;
+ width:100%;aspect-ratio:2/3;padding:clamp(20px,3vw,29px);
+ background:radial-gradient(circle at 75% 15%,rgba(225,186,164,.28),transparent 42%),
+            linear-gradient(140deg,#1b263b 0%,#27354c 42%,#0a1424 100%);
+ color:#f1ece6;border:1px solid rgba(198,166,130,.4);border-radius:8px;
+ box-shadow:14px 18px 30px rgba(18,30,44,.2),inset 0 0 0 5px rgba(225,202,166,.04);
+ text-align:left;overflow:hidden;
+}
+body.cinematic-home .other-book-glyph:before{
+ content:"✧";position:absolute;top:21%;right:13%;font:110px/1 Georgia,serif;color:#cc9e96;opacity:.22;
+}
+body.cinematic-home .other-book-glyph span{font:800 clamp(10px,1.3vw,15px)/1.35 system-ui,sans-serif;letter-spacing:.18em;color:#e3bac1}
+body.cinematic-home .other-book-glyph strong{position:relative;font:600 clamp(28px,3vw,42px)/1.05 Georgia,serif;letter-spacing:-.03em;color:#ffefe8;max-width:235px;text-wrap:balance}
+body.cinematic-home .other-book-glyph small{font:800 9px/1.3 system-ui,sans-serif;letter-spacing:.14em;color:#ddd4cc}
+body.cinematic-home .other-book-copy{min-width:0}
+body.cinematic-home .other-book-status{font:800 11px/1.5 system-ui,sans-serif;letter-spacing:.1em;color:#7a5264;margin:0 0 13px}
+body.cinematic-home .other-book-copy h3{color:#1a344c;font-size:clamp(29px,3.2vw,43px);max-width:630px}
+body.cinematic-home .other-book-copy h3 em{font-style:normal;color:#735067}
+body.cinematic-home .other-book-copy p:not(.other-book-status){color:#4b5a65;max-width:620px}
+body.cinematic-home .other-book-clarify{font-size:13px}
+body.cinematic-home .other-book-copy .actions{margin-top:22px}
+body.cinematic-home .other-book-copy .btn:not(.primary){border-color:#9cabb7;color:#31485c}
+body.cinematic-home .other-book-copy .btn:hover{transform:translateY(-2px)}
+
+/* Uma experiência editorial separada para a série de terror, sem alterar Ruínas. */
+body.diary-landing{background:#f4f0e9;color:#233245;--text:#233245;--gold:#a47465;--muted:#62717b}
+body.diary-landing:before{display:none}
+body.diary-landing .sitehead{background:rgba(248,246,240,.97);border-bottom-color:#ddd9d2}
+body.diary-landing .sitehead nav{color:#495662}
+body.diary-landing .sitehead nav a:hover{color:#875b6a}
+body.diary-landing .header-cta{background:#293348;color:#fff;border-color:#293348}
+body.diary-landing .header-cta:hover{background:#354a62}
+body.diary-landing .diary-hero{
+ padding:clamp(55px,6.8vw,98px) 0;
+ background:radial-gradient(ellipse 52% 70% at 87% 35%,rgba(149,100,103,.17),transparent 77%),
+            linear-gradient(115deg,#161f30,#233247 54%,#121d2d);color:#eaf0f3;
+ overflow:hidden;
+}
+body.diary-landing .diary-hero-grid{
+ display:grid;grid-template-columns:minmax(0,1.2fr) minmax(230px,.8fr);
+ gap:clamp(30px,5vw,78px);align-items:center;
+}
+body.diary-landing .diary-kicker{
+ font:800 11px/1.6 system-ui,sans-serif;letter-spacing:.19em;text-transform:uppercase;
+ margin:0 0 16px;color:#a2776b;
+}
+body.diary-landing .diary-hero .diary-kicker{color:#e6bcae}
+body.diary-landing h1{font-size:clamp(46px,6vw,84px);line-height:1.04;max-width:720px}
+body.diary-landing h1 em{color:#edc0b7}
+body.diary-landing .diary-hero .diary-lead{font-size:clamp(18px,2.1vw,22px);line-height:1.5;color:#f6e8df}
+body.diary-landing .diary-hero .diary-copy>p:not(.diary-kicker){max-width:650px}
+body.diary-landing .diary-hero .diary-copy>p:not(.diary-kicker):not(.diary-lead){color:#d2dce4}
+body.diary-landing .diary-hero .diary-copy .diary-small{font-size:12px;line-height:1.6;color:#c9d1da!important;margin:17px 0 0}
+body.diary-landing .diary-hero .btn.primary{background:#f0cbb8;border-color:#f0cbb8;color:#1c2a3a}
+body.diary-landing .diary-hero .btn:not(.primary){color:#f5e9e3;border-color:rgba(246,217,199,.43)}
+body.diary-landing .diary-hero .btn:hover{transform:translateY(-2px)}
+body.diary-landing .diary-cover-display{max-width:370px;width:100%;justify-self:center}
+body.diary-landing .diary-cover-frame{
+ position:relative;display:flex;flex-direction:column;justify-content:space-between;
+ aspect-ratio:2/3;padding:clamp(28px,4vw,43px);width:100%;
+ background:radial-gradient(circle at 72% 23%,rgba(190,122,142,.3),transparent 39%),
+            radial-gradient(circle at 27% 82%,rgba(75,88,121,.44),transparent 45%),
+            linear-gradient(140deg,#202a3f,#101722 76%);
+ border:1px solid #ad8b86;border-radius:8px;overflow:hidden;
+ box-shadow:24px 26px 52px rgba(0,0,0,.32),inset 0 0 0 8px rgba(251,233,218,.025);
+}
+body.diary-landing .diary-cover-frame:after{content:"";position:absolute;inset:20px;border:1px solid rgba(228,186,181,.25);pointer-events:none}
+body.diary-landing .diary-cover-eyebrow{font:800 11px/1.5 system-ui,sans-serif;letter-spacing:.15em;color:#e3b2b1}
+body.diary-landing .diary-cover-graphic{position:absolute;top:24%;right:16%;font:125px/1 Georgia,serif;color:#d9a8b2;opacity:.21}
+body.diary-landing .diary-cover-label{font:800 13px/1.4 system-ui,sans-serif;letter-spacing:.22em;color:#d7b1b1}
+body.diary-landing .diary-cover-frame strong{position:relative;color:#fff2e8;font:500 clamp(31px,3.6vw,48px)/1.02 Georgia,serif;letter-spacing:-.03em}
+body.diary-landing .diary-cover-foot{font:800 9px/1.6 system-ui,sans-serif;letter-spacing:.15em;color:#eac8c1}
+body.diary-landing .diary-cover-disclaimer{font-size:11px;text-align:center;margin:15px 0 0;color:#e1cdd0}
+body.diary-landing .diary-narrow{max-width:1000px}
+body.diary-landing .diary-content,body.diary-landing .diary-formats,body.diary-landing .diary-next{
+ padding:clamp(60px,8vw,95px) 0;
+}
+body.diary-landing .diary-content h2,body.diary-landing .diary-formats h2,body.diary-landing .diary-next h2{color:#1c3244;max-width:750px}
+body.diary-landing .diary-content .diary-narrow>p:not(.diary-kicker),body.diary-landing .diary-next p:not(.diary-kicker){max-width:830px;color:#53616e}
+body.diary-landing .diary-highlights{
+ display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:35px;
+}
+body.diary-landing .diary-highlights article{
+ padding:24px 20px;background:#fffefa;border:1px solid #e4d9d2;border-radius:12px;
+}
+body.diary-landing .diary-highlights h3{font-size:22px;color:#5a3949}
+body.diary-landing .diary-highlights p{font-size:14px;color:#53616e;line-height:1.65;margin:0}
+body.diary-landing .diary-formats{background:#e8e9e6;border-block:1px solid #d4d7d4}
+body.diary-landing .diary-editions{
+ display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:25px;
+}
+body.diary-landing .diary-edition-card{background:#fffdfa;border-radius:16px;border:1px solid #d9d3cf;padding:27px 26px;box-shadow:0 13px 35px rgba(34,49,64,.08)}
+body.diary-landing .diary-edition-card-muted{background:#f4f3f0}
+body.diary-landing .diary-state{font:800 11px/1.5 system-ui,sans-serif;letter-spacing:.1em;text-transform:uppercase;color:#296050}
+body.diary-landing .diary-state-pending{color:#82664c}
+body.diary-landing .diary-edition-card h3{font-size:29px;color:#203548;margin:11px 0}
+body.diary-landing .diary-edition-card p{color:#50616d;font-size:14px;line-height:1.75}
+body.diary-landing .diary-edition-card .btn.primary{background:#213b53;color:#fff;border-color:#213b53;margin:8px 0 0;white-space:normal;text-align:center}
+body.diary-landing .diary-edition-note{font-size:12px!important;margin:12px 0 0}
+body.diary-landing .diary-coming{display:inline-block;padding:13px 16px;border:1px dashed #aa9d96;border-radius:7px;color:#685d57;font-size:13px}
+body.diary-landing .diary-next{background:linear-gradient(115deg,#f9f6ec,#eee5d7)}
+body.diary-landing .diary-next .btn.primary{background:#213b53;color:#fff}
+body.diary-landing .diary-next .btn:not(.primary){color:#203548;border-color:#a9a09a}
+@media(max-width:850px){
+ body.cinematic-home .other-book-card{grid-template-columns:220px minmax(0,1fr);gap:22px}
+ body.diary-landing .diary-hero-grid{grid-template-columns:minmax(0,1fr) 260px;gap:25px}
+}
+@media(max-width:680px){
+ body.cinematic-home .other-books-section{padding:55px 0}
+ body.cinematic-home .other-book-card{grid-template-columns:1fr;padding:20px;gap:24px}
+ body.cinematic-home .other-book-glyph{width:min(235px,100%);justify-self:center;padding:23px}
+ body.cinematic-home .other-book-glyph strong{font-size:32px}
+ body.cinematic-home .other-book-copy .actions{display:flex;flex-direction:column;align-items:stretch}
+ body.cinematic-home .other-book-copy .btn{width:100%;text-align:center;white-space:normal}
+ body.diary-landing .diary-hero-grid{grid-template-columns:1fr}
+ body.diary-landing .diary-cover-display{width:min(260px,100%)}
+ body.diary-landing .diary-cover-frame{padding:28px}
+ body.diary-landing .diary-cover-frame strong{font-size:33px}
+ body.diary-landing .diary-highlights,body.diary-landing .diary-editions{grid-template-columns:1fr}
+ body.diary-landing .diary-hero .actions,body.diary-landing .diary-next .actions{flex-direction:column}
+ body.diary-landing .diary-actions .btn,body.diary-landing .diary-next .btn{width:100%;text-align:center}
+ body.diary-landing .diary-edition-card{padding:24px 20px}
+}
+@media(prefers-reduced-motion:reduce){
+ body.diary-landing .btn{transition:none!important}
+}
