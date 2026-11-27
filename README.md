@@ -26,10 +26,22 @@ Pré-lançamento: atrair leitores brasileiros de fantasia épica adulta, oferece
 - `guyoshi/dimensoesinfinitassite`: portal de exploração e lore (não é a landing comercial);
 - `guyoshi/dimensoesinfinitas-web` (este): site leve, público e orientado à descoberta/leitura.
 
+## Catálogo editorial (27/11/2026)
+
+- A homepage mantém **Ruínas dos Céus** como foco de conversão; anúncios levam diretamente à landing `/ciclo-de-jesed/ruinas-dos-ceus/` com UTMs.
+- Seção secundária **Outras obras** depois da newsletter, levando a `/diario-sobrenatural/os-elos-das-sombras/`.
+- **Diário Sobrenatural: Os Elos das Sombras** tem página própria, com eBook informado como publicado pelo autor. Link direto KDP ainda não confirmado: o botão utiliza uma busca na Amazon claramente identificada, evitando vender a edição antiga. Impresso revisado em ajustes.
+- Configuração central dos dois links oficiais: `public/livros.js`. Não ativar links `/dp/ASIN` sem verificar título/edição. Consulte `docs/ESTRATEGIA_CATALOGO_RUINAS_DIARIO_20261127.md`.
+- Arte da página de Diário é **tipográfica provisória**, não a capa oficial. Substituir quando a capa atual for importada do repositório literário e otimizada.
+- A amostra de Ruínas agora permite ler **capítulos 1 e 2**, opção de continuação voluntária, sem cadastro obrigatório.
+- **Deploy:** Cloudflare Workers; GitHub por si só não publica o site. Confirmar no domínio após cada alteração.
+
 ## Rotas
 - `/`: marca + livro em destaque + conversão.
 - `/ciclo-de-jesed/ruinas-dos-ceus/`: landing específica para divulgação por criadores, redes e campanhas.
 - `/ciclo-de-jesed/ruinas-dos-ceus/ler/`: **texto integral atual** do Capítulo 1, “O Sopro de Etérea”, com tamanho de fonte, temas, progresso e tela cheia/foco.
+- `/ciclo-de-jesed/ruinas-dos-ceus/ler/capitulo-2/`: Capítulo 2 canônico opcional, sem cadastro.
+- `/diario-sobrenatural/os-elos-das-sombras/`: apresentação do livro já publicado e estado dos formatos.
 - `/privacidade/`: transparência sobre dados e lista.
 - `/inscricao-confirmada/`: destino do double opt-in caso ativado.
 
