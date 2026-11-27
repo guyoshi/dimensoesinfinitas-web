@@ -917,3 +917,17 @@ body.diary-landing .diary-next .btn:not(.primary){color:#203548;border-color:#a9
 @media(prefers-reduced-motion:reduce){
  body.diary-landing .btn{transition:none!important}
 }
+
+/* Capa oficial do Diário Sobrenatural: ativa assim que o arquivo publicado existir.
+   O placeholder atual permanece apenas para evitar imagem quebrada antes do upload. */
+body.cinematic-home .other-book-image-frame,
+body.diary-landing .diary-cover-image-frame{width:100%;max-width:370px;margin:0 auto}
+body.cinematic-home .other-book-image-frame .diary-official-cover,
+body.diary-landing .diary-cover-image-frame .diary-official-cover{display:none;width:100%;height:auto;max-height:none;object-fit:contain;aspect-ratio:2/3;border-radius:8px;box-shadow:14px 18px 34px rgba(18,30,44,.23)}
+body.cinematic-home .other-book-image-frame.cover-ready>.diary-official-cover,
+body.diary-landing .diary-cover-image-frame.cover-ready>.diary-official-cover{display:block}
+body.cinematic-home .other-book-image-frame.cover-ready>.other-book-glyph,
+body.diary-landing .diary-cover-image-frame.cover-ready>.diary-cover-frame{display:none}
+body.diary-landing .diary-cover-image-frame.cover-ready + .diary-cover-disclaimer{display:none}
+body.cinematic-home .other-book-image-frame .other-book-glyph{max-width:100%}
+body.diary-landing .diary-cover-image-frame .diary-cover-frame{max-width:100%}
