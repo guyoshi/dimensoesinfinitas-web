@@ -544,3 +544,13 @@ body.book-hybrid .book-newsletter .newsletter-alternative{margin-top:20px}
 /* Rodapé sem caracteres de copyright renderizados isoladamente */
 body.marketing-page .footer-bottom{min-width:0}
 body.marketing-page .footer-bottom span{overflow-wrap:break-word}
+
+/* Ruínas dos Céus: lançamento anunciado em 23/02/2027 */
+.launch-announcement{margin:22px 0 18px;padding:20px 22px;border:1px solid rgba(229,187,115,.38);border-radius:14px;background:linear-gradient(130deg,rgba(229,187,115,.1),rgba(17,31,49,.8));max-width:620px}
+.launch-announcement p{margin:0}.launch-label{font-size:13px;font-weight:750;letter-spacing:.04em;color:var(--gold2)}.launch-countdown-title{font-size:14px;margin-top:8px!important;color:var(--text)}
+.launch-countdown{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin:12px 0 8px}
+.launch-countdown span{display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px 4px;border:1px solid rgba(246,212,158,.18);background:rgba(9,16,28,.52);border-radius:9px;min-width:0}
+.launch-countdown strong{font:600 clamp(20px,3vw,30px)/1.2 var(--serif);font-variant-numeric:tabular-nums;color:var(--gold2)}
+.launch-countdown small{font-size:10px;color:var(--muted);text-transform:uppercase;letter-spacing:.04em}
+.launch-footnote{font-size:12px;color:var(--muted);line-height:1.55;margin-top:10px!important}
+@media (max-width:420px){.launch-announcement{padding:16px 12px}.launch-countdown{gap:5px}.launch-countdown small{font-size:9px}}
