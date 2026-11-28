@@ -994,3 +994,7 @@ body.diary-landing .sitefoot h2{color:#efaF87}
 body.diary-landing .sitehead nav a{color:#e8ded4}
 body.diary-landing .sitehead nav a:hover,body.diary-landing .sitehead nav a:focus-visible{color:#efb48a}
 body.diary-landing .diary-content .diary-narrow>p:not(.diary-kicker),body.diary-landing .diary-next p:not(.diary-kicker){color:#e0ded9}
+
+/* Rodapé responsivo: a regra da grade deve vencer o seletor de desktop. */
+@media(max-width:960px){body.marketing-page .sitefoot .footer-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:27px}}
+@media(max-width:680px){body.marketing-page .sitefoot .footer-columns{gap:27px 18px;padding-top:43px;padding-bottom:30px}body.marketing-page .sitefoot .footer-brand{grid-column:1/-1;min-width:0}}
