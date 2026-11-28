@@ -998,3 +998,46 @@ body.diary-landing .diary-content .diary-narrow>p:not(.diary-kicker),body.diary-
 /* Rodapé responsivo: a regra da grade deve vencer o seletor de desktop. */
 @media(max-width:960px){body.marketing-page .sitefoot .footer-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:27px}}
 @media(max-width:680px){body.marketing-page .sitefoot .footer-columns{gap:27px 18px;padding-top:43px;padding-bottom:30px}body.marketing-page .sitefoot .footer-brand{grid-column:1/-1;min-width:0}}
+
+/* Ruínas dos Céus: abertura mais clara e artes oficiais do acervo. */
+body.book-hybrid .book-hero{padding:clamp(46px,5.4vw,76px) 0}
+body.book-hybrid .book-hero h1{font-size:clamp(43px,4.85vw,69px);line-height:1.08;max-width:700px}
+body.book-hybrid .book-hero .hero-support{max-width:580px}
+body.book-hybrid .book-hero .actions{margin-top:28px}
+body.book-hybrid .book-hero .cover-stage{padding:clamp(12px,1.5vw,18px)}
+body.book-hybrid .book-launch-band{background:#10243a;border-block:1px solid rgba(239,203,149,.34);padding:27px 0}
+body.book-hybrid .book-launch-band .launch-announcement{max-width:none;margin:0;display:grid;grid-template-columns:minmax(260px,1fr) minmax(390px,1.05fr);gap:4px 32px;align-items:center;padding:22px 30px;background:linear-gradient(110deg,#162e47,#203850)}
+body.book-hybrid .book-launch-band .launch-label{grid-column:1;align-self:end;font-size:13px;letter-spacing:.08em}
+body.book-hybrid .book-launch-band .launch-countdown-title{grid-column:1;margin:0!important}
+body.book-hybrid .book-launch-band .launch-footnote{grid-column:1;max-width:520px;margin:0!important}
+body.book-hybrid .book-launch-band .launch-countdown{grid-column:2;grid-row:1/4;margin:0}
+body.book-hybrid .book-launch-band .launch-countdown span{min-height:72px}
+body.book-hybrid .book-sky-interlude{background:#10263d}
+body.book-hybrid .book-sky-interlude figure{margin:0;position:relative;min-height:clamp(420px,48vw,630px);overflow:hidden}
+body.book-hybrid .book-sky-interlude img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center 39%}
+body.book-hybrid .book-sky-interlude figure:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 39%,rgba(7,22,36,.2) 53%,rgba(7,22,36,.94) 100%);pointer-events:none}
+body.book-hybrid .book-sky-interlude figcaption{position:relative;z-index:1;padding-top:clamp(270px,35vw,465px);padding-bottom:48px;color:#fff7e9}
+body.book-hybrid .book-sky-interlude h2{font:400 clamp(35px,4.3vw,59px)/1.1 Georgia,serif;letter-spacing:-.035em;max-width:750px;margin:0 0 12px;color:#fff5e3}
+body.book-hybrid .book-sky-interlude p{font-size:18px;line-height:1.6;max-width:590px;margin:0;color:#edf2f5}
+body.book-hybrid .book-newsletter{background:linear-gradient(90deg,rgba(8,22,39,.96),rgba(13,31,53,.87) 58%,rgba(14,31,50,.66)),url('/assets/eterea-velas-nas-correntes.webp') center 42%/cover!important}
+body.book-hybrid .book-newsletter .email-card{max-width:760px;background:rgba(8,23,39,.58);border:1px solid rgba(243,209,157,.32);border-radius:22px;padding:clamp(25px,4vw,52px);box-shadow:0 25px 70px rgba(0,0,0,.24);backdrop-filter:blur(7px)}
+body.book-hybrid .sitefoot .footer-bottom{justify-content:flex-start}
+body.book-hybrid .sitefoot .footer-bottom>span{display:block}
+@media(max-width:850px){
+ body.book-hybrid .book-launch-band .launch-announcement{grid-template-columns:1fr;gap:8px}
+ body.book-hybrid .book-launch-band .launch-label,body.book-hybrid .book-launch-band .launch-countdown-title,body.book-hybrid .book-launch-band .launch-footnote,body.book-hybrid .book-launch-band .launch-countdown{grid-column:1;grid-row:auto}
+ body.book-hybrid .book-launch-band .launch-countdown{margin:6px 0}
+}
+@media(max-width:680px){
+ body.book-hybrid .book-hero{padding:42px 0 50px}
+ body.book-hybrid .book-hero h1{font-size:clamp(37px,9.4vw,50px)}
+ body.book-hybrid .book-launch-band{padding:18px 0}
+ body.book-hybrid .book-launch-band .launch-announcement{padding:20px 16px}
+ body.book-hybrid .book-launch-band .launch-countdown span{min-height:66px}
+ body.book-hybrid .book-sky-interlude figure{min-height:470px}
+ body.book-hybrid .book-sky-interlude img{object-position:42% center}
+ body.book-hybrid .book-sky-interlude figcaption{padding-top:320px;padding-bottom:35px}
+ body.book-hybrid .book-sky-interlude h2{font-size:clamp(31px,8vw,43px)}
+ body.book-hybrid .book-sky-interlude p{font-size:16px}
+ body.book-hybrid .book-newsletter .email-card{padding:28px 20px}
+}
