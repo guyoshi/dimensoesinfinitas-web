@@ -1047,3 +1047,14 @@ body.marketing-page .visually-hidden{position:absolute!important;width:1px!impor
 body.marketing-page .beta-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
 body.marketing-page .beta-card p{font-size:clamp(20px,2vw,26px);line-height:1.45}
 @media(max-width:680px){body.marketing-page .beta-grid{grid-template-columns:1fr}}
+
+/* Títulos da história e da experiência ocupam toda a largura da seção. */
+body.book-hybrid .book-story .book-story-title{max-width:980px;margin:0 auto 46px;text-align:center;color:#1c2d40;font-size:clamp(35px,4.15vw,58px);line-height:1.14;letter-spacing:-.035em}
+body.book-hybrid .book-story .book-story-title:after{content:"";display:block;width:76px;height:2px;margin:23px auto 0;background:linear-gradient(90deg,transparent,#b4854c,transparent)}
+body.book-hybrid .book-story .book-split{align-items:start}
+body.book-hybrid .book-experience .book-heading{text-align:center}
+body.book-hybrid .book-experience .book-heading h2{max-width:none;margin-left:auto;margin-right:auto;font-size:clamp(30px,3.55vw,50px);line-height:1.17}
+body.book-hybrid .book-experience .book-heading h2:after{margin-left:auto;margin-right:auto;background:linear-gradient(90deg,transparent,#b4854c,transparent)}
+body.book-hybrid .book-experience .book-heading p{margin-left:auto;margin-right:auto}
+@media(min-width:1000px){body.book-hybrid .book-experience .book-heading h2{white-space:nowrap}}
+@media(max-width:680px){body.book-hybrid .book-story .book-story-title{margin-bottom:30px;font-size:clamp(33px,8.5vw,43px)}body.book-hybrid .book-experience .book-heading h2{font-size:clamp(31px,8vw,42px)}}
