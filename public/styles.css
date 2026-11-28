@@ -1069,3 +1069,15 @@ body.book-hybrid .book-beta .beta-card footer{position:relative;z-index:1}
 @media(hover:hover) and (pointer:fine){body.book-hybrid .book-beta .beta-card:hover{transform:translateY(-7px);border-color:#bd8e57;background:linear-gradient(155deg,#fffdf9,#f5e8d5);box-shadow:0 25px 50px rgba(31,48,65,.18)}body.book-hybrid .book-beta .beta-card:hover:before{color:#815a30}}
 @media(prefers-reduced-motion:reduce){body.book-hybrid .book-beta .beta-card{transition:none}}
 @media(max-width:680px){body.book-hybrid .book-beta .beta-card{min-height:0}}
+
+/* Rodapé comum nas páginas de leitura, sem interferir no texto do capítulo. */
+body.reader-page .sitefoot{padding:0;border-top:1px solid #2b3e50;background:#13243a;color:#e2e6eb}
+body.reader-page .sitefoot .footer-columns{display:grid;grid-template-columns:minmax(220px,1.5fr) repeat(3,minmax(120px,1fr));gap:35px;padding-top:56px;padding-bottom:48px;align-items:start}
+body.reader-page .sitefoot .footer-brand strong{display:block;font:30px/1.2 Georgia,"Times New Roman",serif;color:#fff}
+body.reader-page .sitefoot .footer-brand p{max-width:290px;line-height:1.7;margin:18px 0 0}
+body.reader-page .sitefoot .footer-group h2{font:700 14px/1.5 system-ui,sans-serif;letter-spacing:.08em;text-transform:uppercase;color:#f6d49c;margin:0 0 20px}
+body.reader-page .sitefoot .footer-group a{display:block;color:#e2e6eb;margin:0 0 10px;text-decoration:none}
+body.reader-page .sitefoot .footer-group a:hover{text-decoration:underline;color:#fff}
+body.reader-page .sitefoot .footer-bottom{border-top:1px solid rgba(255,255,255,.16);padding:27px 0;justify-content:flex-start}
+@media(max-width:960px){body.reader-page .sitefoot .footer-columns{grid-template-columns:repeat(2,minmax(0,1fr));gap:27px}}
+@media(max-width:680px){body.reader-page .sitefoot .footer-columns{gap:27px 18px;padding-top:43px;padding-bottom:30px}body.reader-page .sitefoot .footer-brand{grid-column:1/-1;min-width:0}}
