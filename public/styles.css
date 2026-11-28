@@ -931,3 +931,61 @@ body.diary-landing .diary-cover-image-frame.cover-ready>.diary-cover-frame{displ
 body.diary-landing .diary-cover-image-frame.cover-ready + .diary-cover-disclaimer{display:none}
 body.cinematic-home .other-book-image-frame .other-book-glyph{max-width:100%}
 body.diary-landing .diary-cover-image-frame .diary-cover-frame{max-width:100%}
+
+/* Diário Sobrenatural: atmosfera própria, com artes oficiais do acervo. */
+body.diary-landing{background:#12171b;color:#e8e0d8;--text:#e8e0d8;--muted:#b9b8b4;--gold:#d3946d}
+body.diary-landing .sitehead{background:#141a20;border-bottom:1px solid rgba(231,173,137,.22)}
+body.diary-landing .sitehead .brand img{filter:brightness(0) invert(1)}
+body.diary-landing .sitehead nav{color:#e8ded4}
+body.diary-landing .sitehead nav a:hover{color:#efb48a}
+body.diary-landing .header-cta{background:#d3946d;border-color:#d3946d;color:#161a20}
+body.diary-landing .header-cta:hover{background:#efb48a;border-color:#efb48a}
+body.diary-landing .diary-hero{
+ position:relative;isolation:isolate;
+ background:linear-gradient(90deg,rgba(12,17,22,.97) 0%,rgba(16,21,27,.91) 51%,rgba(17,20,23,.73) 100%),url('/assets/diario-carnam.webp') center 45%/cover;
+ padding:clamp(75px,8vw,125px) 0;
+}
+body.diary-landing .diary-hero:after{content:"";position:absolute;inset:auto 0 0;height:90px;background:linear-gradient(transparent,#12171b);pointer-events:none;z-index:-1}
+body.diary-landing .diary-hero-grid{grid-template-columns:minmax(0,1.15fr) minmax(260px,.75fr);gap:clamp(36px,7vw,100px)}
+body.diary-landing h1{color:#fff1e6;font-size:clamp(49px,6.3vw,87px);text-wrap:balance}
+body.diary-landing h1 em{color:#edae87}
+body.diary-landing .diary-hero .diary-lead{color:#f5e9df}
+body.diary-landing .diary-hero .diary-copy>p:not(.diary-lead){color:#d5d3d1}
+body.diary-landing .diary-cover-display{max-width:360px}
+body.diary-landing .diary-cover-image-frame.cover-ready>.diary-official-cover{box-shadow:0 30px 80px rgba(0,0,0,.6),0 0 0 1px rgba(247,189,145,.28)}
+body.diary-landing .diary-hero .btn.primary{background:#edb58f;border-color:#edb58f;color:#1c1a19}
+body.diary-landing .diary-hero .btn:not(.primary){border-color:rgba(242,203,175,.65)}
+body.diary-landing .diary-content{background:#171e22}
+body.diary-landing .diary-content h2,body.diary-landing .diary-formats h2,body.diary-landing .diary-next h2{color:#f6e9dc}
+body.diary-landing .diary-content .diary-narrow>p,body.diary-landing .diary-next p{color:#c9c8c4}
+body.diary-landing .diary-scene{margin:37px 0 0}
+body.diary-landing .diary-scene img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;border:1px solid rgba(237,181,143,.24);box-shadow:0 22px 45px rgba(0,0,0,.3)}
+body.diary-landing .diary-scene figcaption{margin-top:12px;color:#c4b6aa;font-size:14px;line-height:1.5}
+body.diary-landing .diary-highlights{margin-top:38px}
+body.diary-landing .diary-highlights article{background:#202b2f;border-color:rgba(237,181,143,.18)}
+body.diary-landing .diary-highlights h3{color:#efb58e}
+body.diary-landing .diary-highlights p{color:#d0d1cc;font-size:16px}
+body.diary-landing .diary-formats{background:#10171b;border-block:1px solid rgba(237,181,143,.15)}
+body.diary-landing .diary-edition-card{background:#20282c;border-color:rgba(237,181,143,.24);box-shadow:0 16px 35px rgba(0,0,0,.16)}
+body.diary-landing .diary-edition-card-muted{background:#1a2225}
+body.diary-landing .diary-edition-card h3{color:#f4e8de;margin:0 0 15px}
+body.diary-landing .diary-edition-card p{color:#d3d0cb;font-size:16px}
+body.diary-landing .diary-edition-card .btn.primary{background:#e5a87f;border-color:#e5a87f;color:#171b1e}
+body.diary-landing .diary-coming{color:#d7c7bb;border-color:#a07861}
+body.diary-landing .diary-next{
+ background:linear-gradient(90deg,rgba(14,19,23,.96),rgba(14,19,23,.78)),url('/assets/diario-rua.webp') center/cover;
+ border-top:1px solid rgba(237,181,143,.2);
+}
+body.diary-landing .diary-next .btn.primary{background:#e5a87f;border-color:#e5a87f;color:#171b1e}
+body.diary-landing .diary-next .btn:not(.primary){color:#f8e9dc;border-color:#d7b69e}
+body.diary-landing .sitefoot{background:#101417;border-top:1px solid rgba(237,181,143,.22)}
+body.diary-landing .sitefoot,body.diary-landing .sitefoot a{color:#d9d2cb}
+body.diary-landing .sitefoot h2{color:#efaF87}
+@media(max-width:850px){body.diary-landing .diary-hero-grid{grid-template-columns:minmax(0,1fr) 260px;gap:30px}}
+@media(max-width:680px){
+ body.diary-landing .diary-hero{padding:60px 0 70px;background-position:55% center}
+ body.diary-landing .diary-hero-grid{grid-template-columns:1fr}
+ body.diary-landing .diary-cover-display{width:min(260px,75vw)}
+ body.diary-landing .diary-scene{margin-top:28px}
+ body.diary-landing .diary-highlights p,body.diary-landing .diary-edition-card p{font-size:16px}
+}
