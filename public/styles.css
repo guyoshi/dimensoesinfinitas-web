@@ -989,3 +989,8 @@ body.diary-landing .sitefoot h2{color:#efaF87}
  body.diary-landing .diary-scene{margin-top:28px}
  body.diary-landing .diary-highlights p,body.diary-landing .diary-edition-card p{font-size:16px}
 }
+
+/* Contraste dos links e do texto sobre os fundos fotográficos. */
+body.diary-landing .sitehead nav a{color:#e8ded4}
+body.diary-landing .sitehead nav a:hover,body.diary-landing .sitehead nav a:focus-visible{color:#efb48a}
+body.diary-landing .diary-content .diary-narrow>p:not(.diary-kicker),body.diary-landing .diary-next p:not(.diary-kicker){color:#e0ded9}
