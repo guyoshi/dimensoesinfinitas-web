@@ -1041,3 +1041,9 @@ body.book-hybrid .sitefoot .footer-bottom>span{display:block}
  body.book-hybrid .book-sky-interlude p{font-size:16px}
  body.book-hybrid .book-newsletter .email-card{padding:28px 20px}
 }
+
+/* Rótulos de formulário acessíveis sem bloco visual deslocado. */
+body.marketing-page .visually-hidden{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important}
+body.marketing-page .beta-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+body.marketing-page .beta-card p{font-size:clamp(20px,2vw,26px);line-height:1.45}
+@media(max-width:680px){body.marketing-page .beta-grid{grid-template-columns:1fr}}
