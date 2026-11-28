@@ -1058,3 +1058,5 @@ body.book-hybrid .book-experience .book-heading h2:after{margin-left:auto;margin
 body.book-hybrid .book-experience .book-heading p{margin-left:auto;margin-right:auto}
 @media(min-width:1000px){body.book-hybrid .book-experience .book-heading h2{white-space:nowrap}}
 @media(max-width:680px){body.book-hybrid .book-story .book-story-title{margin-bottom:30px;font-size:clamp(33px,8.5vw,43px)}body.book-hybrid .book-experience .book-heading h2{font-size:clamp(31px,8vw,42px)}}
+
+body.book-hybrid .book-experience .book-heading{max-width:none;width:100%}
